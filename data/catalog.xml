@@ -1,0 +1,1891 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<videoCatalog>
+  <movies>
+    <!-- ==================== THRILLER (10) ==================== -->
+    <movie id="mov-0001">
+      <title>Se7en</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Thriller</genre>
+      <releaseYear>1995</releaseYear>
+      <imdbRating>8.8</imdbRating>
+      <country>USA</country>
+      <synopsis>Verification update sentence one. Verification update sentence two.</synopsis>
+      <cast>
+        <actor id="actor-m0001-1">
+          <name>Brad Pitt</name>
+          <role>Detective David Mills</role>
+        </actor>
+        <actor id="actor-m0001-2">
+          <name>Morgan Freeman</name>
+          <role>Detective William Somerset</role>
+        </actor>
+        <actor id="actor-m0001-3">
+          <name>Kevin Spacey</name>
+          <role>John Doe</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-0002">
+      <title>Zodiac</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Thriller</genre>
+      <releaseYear>2007</releaseYear>
+      <imdbRating>7.7</imdbRating>
+      <country>USA</country>
+      <synopsis>A political cartoonist, a reporter, and a detective become obsessed with uncovering the true identity of the Zodiac Killer who terrorized the San Francisco Bay Area in the late 1960s and early 1970s. Decades of investigation yield only frustration as the case grows cold without a definitive resolution.</synopsis>
+      <cast>
+        <actor id="actor-m0002-1">
+          <name>Jake Gyllenhaal</name>
+          <role>Robert Graysmith</role>
+        </actor>
+        <actor id="actor-m0002-2">
+          <name>Mark Ruffalo</name>
+          <role>Detective David Toschi</role>
+        </actor>
+        <actor id="actor-m0002-3">
+          <name>Robert Downey Jr.</name>
+          <role>Paul Avery</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-0003">
+      <title>Prisoners</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Thriller</genre>
+      <releaseYear>2013</releaseYear>
+      <imdbRating>8.1</imdbRating>
+      <country>USA</country>
+      <synopsis>When two young girls go missing on Thanksgiving, a desperate father takes the law into his own hands while a determined detective pursues every lead. The investigation spirals into a dark examination of faith, morality, and how far a parent will go to protect their child.</synopsis>
+      <cast>
+        <actor id="actor-m0003-1">
+          <name>Hugh Jackman</name>
+          <role>Keller Dover</role>
+        </actor>
+        <actor id="actor-m0003-2">
+          <name>Jake Gyllenhaal</name>
+          <role>Detective Loki</role>
+        </actor>
+        <actor id="actor-m0003-3">
+          <name>Paul Dano</name>
+          <role>Alex Jones</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-0004">
+      <title>No Country for Old Men</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Thriller</genre>
+      <releaseYear>2007</releaseYear>
+      <imdbRating>8.2</imdbRating>
+      <country>USA</country>
+      <synopsis>A hunter stumbles upon a drug deal gone wrong in the Texas desert and takes the money, triggering a relentless pursuit by an unstoppable, philosophically driven assassin. An aging sheriff reflects on a world of escalating violence he no longer recognizes as his own.</synopsis>
+      <cast>
+        <actor id="actor-m0004-1">
+          <name>Javier Bardem</name>
+          <role>Anton Chigurh</role>
+        </actor>
+        <actor id="actor-m0004-2">
+          <name>Josh Brolin</name>
+          <role>Llewelyn Moss</role>
+        </actor>
+        <actor id="actor-m0004-3">
+          <name>Tommy Lee Jones</name>
+          <role>Sheriff Ed Tom Bell</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-0005">
+      <title>Gone Girl</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Thriller</genre>
+      <releaseYear>2014</releaseYear>
+      <imdbRating>8.1</imdbRating>
+      <country>USA</country>
+      <synopsis>On the morning of his fifth wedding anniversary, Nick Dunne reports that his wife Amy has disappeared, and the media frenzy that follows reveals troubling secrets about their marriage. As the investigation deepens, the narrative spins into a chilling battle of manipulation and perception.</synopsis>
+      <cast>
+        <actor id="actor-m0005-1">
+          <name>Ben Affleck</name>
+          <role>Nick Dunne</role>
+        </actor>
+        <actor id="actor-m0005-2">
+          <name>Rosamund Pike</name>
+          <role>Amy Dunne</role>
+        </actor>
+        <actor id="actor-m0005-3">
+          <name>Neil Patrick Harris</name>
+          <role>Desi Collings</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-0006">
+      <title>Shutter Island</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Thriller</genre>
+      <releaseYear>2010</releaseYear>
+      <imdbRating>8.1</imdbRating>
+      <country>USA</country>
+      <synopsis>A U.S. Marshal investigates the disappearance of a murderer who has escaped from an island facility for the criminally insane, but the deeper he digs, the more his own sanity comes into question. The island's secrets unravel into a harrowing psychological twist that reframes everything he believed about his past.</synopsis>
+      <cast>
+        <actor id="actor-m0006-1">
+          <name>Leonardo DiCaprio</name>
+          <role>Teddy Daniels</role>
+        </actor>
+        <actor id="actor-m0006-2">
+          <name>Mark Ruffalo</name>
+          <role>Chuck Aule</role>
+        </actor>
+        <actor id="actor-m0006-3">
+          <name>Ben Kingsley</name>
+          <role>Dr. John Cawley</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-0007">
+      <title>The Invisible Guest</title>
+      <originalLanguage>Spanish</originalLanguage>
+      <genre>Thriller</genre>
+      <releaseYear>2016</releaseYear>
+      <imdbRating>8.1</imdbRating>
+      <country>Spain</country>
+      <synopsis>A successful businessman wakes up next to the murdered body of his lover in a locked hotel room with no memory of what happened, and hires a prestigious defense attorney to prepare his alibi. As the attorney reconstructs the events of that night, the full and devastating truth emerges in shocking layers.</synopsis>
+      <cast>
+        <actor id="actor-m0007-1">
+          <name>Mario Casas</name>
+          <role>Adrian Doria</role>
+        </actor>
+        <actor id="actor-m0007-2">
+          <name>Ana Wagener</name>
+          <role>Virginia Goodman</role>
+        </actor>
+        <actor id="actor-m0007-3">
+          <name>Barbara Lennie</name>
+          <role>Laura Vidal</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-0008">
+      <title>Parasite</title>
+      <originalLanguage>Korean</originalLanguage>
+      <genre>Thriller</genre>
+      <releaseYear>2019</releaseYear>
+      <imdbRating>8.5</imdbRating>
+      <country>South Korea</country>
+      <synopsis>A poor family schemes to become employed by a wealthy household by posing as unrelated, highly qualified individuals, but their carefully constructed deception unravels when a shocking secret hidden beneath the mansion comes to light. The film escalates from dark comedy into a violent and tragic commentary on class inequality.</synopsis>
+      <cast>
+        <actor id="actor-m0008-1">
+          <name>Song Kang-ho</name>
+          <role>Park Dong-ik</role>
+        </actor>
+        <actor id="actor-m0008-2">
+          <name>Choi Woo-shik</name>
+          <role>Kim Ki-woo</role>
+        </actor>
+        <actor id="actor-m0008-3">
+          <name>Park So-dam</name>
+          <role>Kim Ki-jung</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-0009">
+      <title>Oldboy</title>
+      <originalLanguage>Korean</originalLanguage>
+      <genre>Thriller</genre>
+      <releaseYear>2003</releaseYear>
+      <imdbRating>8.1</imdbRating>
+      <country>South Korea</country>
+      <synopsis>A man is inexplicably imprisoned in a private cell for fifteen years and released without explanation, then given five days to find out why he was imprisoned and who his captor was. The truth he uncovers is so horrifying that it raises the question of whether some answers are better left unknown.</synopsis>
+      <cast>
+        <actor id="actor-m0009-1">
+          <name>Choi Min-sik</name>
+          <role>Oh Dae-su</role>
+        </actor>
+        <actor id="actor-m0009-2">
+          <name>Yoo Ji-tae</name>
+          <role>Lee Woo-jin</role>
+        </actor>
+        <actor id="actor-m0009-3">
+          <name>Kang Hye-jung</name>
+          <role>Mi-do</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-0010">
+      <title>The Body</title>
+      <originalLanguage>Spanish</originalLanguage>
+      <genre>Thriller</genre>
+      <releaseYear>2012</releaseYear>
+      <imdbRating>6.9</imdbRating>
+      <country>Spain</country>
+      <synopsis>A detective investigates the mysterious disappearance of a woman's corpse from the morgue, while her grieving husband appears to be hiding something about the night she died. Director Oriol Paulo weaves a clever cat-and-mouse thriller that keeps the audience guessing until its final revelation.</synopsis>
+      <cast>
+        <actor id="actor-m0010-1">
+          <name>Jose Coronado</name>
+          <role>Inspector Jaime Pena</role>
+        </actor>
+        <actor id="actor-m0010-2">
+          <name>Hugo Silva</name>
+          <role>Alex Ulloa</role>
+        </actor>
+        <actor id="actor-m0010-3">
+          <name>Belen Rueda</name>
+          <role>Mayka Villaverde</role>
+        </actor>
+      </cast>
+    </movie>
+    <!-- ==================== MYSTERY (10) ==================== -->
+    <movie id="mov-0011">
+      <title>Memento</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Mystery</genre>
+      <releaseYear>2000</releaseYear>
+      <imdbRating>8.4</imdbRating>
+      <country>USA</country>
+      <synopsis>A man with short-term memory loss uses Polaroid photographs and tattoos to piece together clues in his quest to find his wife's murderer. The film's reverse chronological structure implicates the audience in the protagonist's unreliable reconstruction of events.</synopsis>
+      <cast>
+        <actor id="actor-m0011-1">
+          <name>Guy Pearce</name>
+          <role>Leonard Shelby</role>
+        </actor>
+        <actor id="actor-m0011-2">
+          <name>Carrie-Anne Moss</name>
+          <role>Natalie</role>
+        </actor>
+        <actor id="actor-m0011-3">
+          <name>Joe Pantoliano</name>
+          <role>Teddy</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-0012">
+      <title>The Prestige</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Mystery</genre>
+      <releaseYear>2006</releaseYear>
+      <imdbRating>8.5</imdbRating>
+      <country>USA</country>
+      <synopsis>Two rival Victorian-era magicians wage a bitter war of obsession and sabotage, each willing to sacrifice everything to perform the ultimate illusion. The film's three-act structure mirrors the anatomy of a magic trick, concealing its devastating secret in plain sight until the very end.</synopsis>
+      <cast>
+        <actor id="actor-m0012-1">
+          <name>Christian Bale</name>
+          <role>Alfred Borden</role>
+        </actor>
+        <actor id="actor-m0012-2">
+          <name>Hugh Jackman</name>
+          <role>Robert Angier</role>
+        </actor>
+        <actor id="actor-m0012-3">
+          <name>Michael Caine</name>
+          <role>Cutter</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-0013">
+      <title>Knives Out</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Mystery</genre>
+      <releaseYear>2019</releaseYear>
+      <imdbRating>7.9</imdbRating>
+      <country>USA</country>
+      <synopsis>When a renowned crime novelist is found dead the morning after his birthday party, a sharp private detective is hired anonymously to investigate the case alongside the local police. The ensemble whodunit subverts genre conventions by revealing key information early, then reframing what that information actually means.</synopsis>
+      <cast>
+        <actor id="actor-m0013-1">
+          <name>Daniel Craig</name>
+          <role>Benoit Blanc</role>
+        </actor>
+        <actor id="actor-m0013-2">
+          <name>Ana de Armas</name>
+          <role>Marta Cabrera</role>
+        </actor>
+        <actor id="actor-m0013-3">
+          <name>Chris Evans</name>
+          <role>Ransom Drysdale</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-0014">
+      <title>The Usual Suspects</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Mystery</genre>
+      <releaseYear>1995</releaseYear>
+      <imdbRating>8.5</imdbRating>
+      <country>USA</country>
+      <synopsis>Following a deadly harbor explosion that kills twenty-seven people, the sole survivor recounts how a group of criminals were drawn together and manipulated by a legendary and seemingly mythical crime lord known as Keyser Soze. The film's unreliable narrator delivers one of cinema's most celebrated final twists.</synopsis>
+      <cast>
+        <actor id="actor-m0014-1">
+          <name>Kevin Spacey</name>
+          <role>Roger "Verbal" Kint</role>
+        </actor>
+        <actor id="actor-m0014-2">
+          <name>Gabriel Byrne</name>
+          <role>Dean Keaton</role>
+        </actor>
+        <actor id="actor-m0014-3">
+          <name>Chazz Palminteri</name>
+          <role>Agent Dave Kujan</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-0015">
+      <title>Marshland</title>
+      <originalLanguage>Spanish</originalLanguage>
+      <genre>Mystery</genre>
+      <releaseYear>2014</releaseYear>
+      <imdbRating>7.5</imdbRating>
+      <country>Spain</country>
+      <synopsis>Two detectives with contrasting moral codes are sent to a remote Andalusian marshland in post-Franco Spain to investigate the disappearance of two teenage girls who turn up dead. The case forces them to navigate not only the crime but also the oppressive local power structures that complicate any pursuit of justice.</synopsis>
+      <cast>
+        <actor id="actor-m0015-1">
+          <name>Raul Arevalo</name>
+          <role>Pedro Suarez</role>
+        </actor>
+        <actor id="actor-m0015-2">
+          <name>Javier Gutierrez</name>
+          <role>Juan Robles</role>
+        </actor>
+        <actor id="actor-m0015-3">
+          <name>Antonio de la Torre</name>
+          <role>Rodrigo</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-0016">
+      <title>The Others</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Mystery</genre>
+      <releaseYear>2001</releaseYear>
+      <imdbRating>7.6</imdbRating>
+      <country>Spain</country>
+      <synopsis>A devout woman living in a darkened Jersey mansion during World War II becomes convinced that the house she shares with her photosensitive children is haunted by mysterious intruders. The atmospheric slow-burn mystery culminates in a twist that recontextualizes the entire story from a radically different perspective.</synopsis>
+      <cast>
+        <actor id="actor-m0016-1">
+          <name>Nicole Kidman</name>
+          <role>Grace Stewart</role>
+        </actor>
+        <actor id="actor-m0016-2">
+          <name>Fionnula Flanagan</name>
+          <role>Mrs. Bertha Mills</role>
+        </actor>
+        <actor id="actor-m0016-3">
+          <name>Christopher Eccleston</name>
+          <role>Charles Stewart</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-0017">
+      <title>Mulholland Drive</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Mystery</genre>
+      <releaseYear>2001</releaseYear>
+      <imdbRating>7.9</imdbRating>
+      <country>USA</country>
+      <synopsis>An aspiring actress arrives in Hollywood and befriends an amnesiac woman who survived a car accident on Mulholland Drive, and together they follow cryptic clues toward an identity that may not exist. David Lynch's surrealist neo-noir operates as a dream logic puzzle whose second half inverts and shatters the first.</synopsis>
+      <cast>
+        <actor id="actor-m0017-1">
+          <name>Naomi Watts</name>
+          <role>Betty Elms / Diane Selwyn</role>
+        </actor>
+        <actor id="actor-m0017-2">
+          <name>Laura Harring</name>
+          <role>Rita / Camilla Rhodes</role>
+        </actor>
+        <actor id="actor-m0017-3">
+          <name>Justin Theroux</name>
+          <role>Adam Kesher</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-0018">
+      <title>Vertigo</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Mystery</genre>
+      <releaseYear>1958</releaseYear>
+      <imdbRating>7.9</imdbRating>
+      <country>USA</country>
+      <synopsis>A retired detective suffering from acrophobia is hired to follow a woman he believes is possessed by a mysterious spirit, only to become dangerously obsessed with her. Alfred Hitchcock's psychological masterwork explores themes of obsession, identity, and the male gaze through a labyrinthine mystery set in San Francisco.</synopsis>
+      <cast>
+        <actor id="actor-m0018-1">
+          <name>James Stewart</name>
+          <role>John "Scottie" Ferguson</role>
+        </actor>
+        <actor id="actor-m0018-2">
+          <name>Kim Novak</name>
+          <role>Madeleine Elster / Judy Barton</role>
+        </actor>
+        <actor id="actor-m0018-3">
+          <name>Barbara Bel Geddes</name>
+          <role>Midge Wood</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-0019">
+      <title>Rear Window</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Mystery</genre>
+      <releaseYear>1954</releaseYear>
+      <imdbRating>8.5</imdbRating>
+      <country>USA</country>
+      <synopsis>A photographer confined to his apartment with a broken leg passes the time by spying on his neighbors through his rear window and becomes convinced that one of them has murdered his wife. Hitchcock transforms voyeurism into tension as the suspicion escalates and the observer risks becoming the observed.</synopsis>
+      <cast>
+        <actor id="actor-m0019-1">
+          <name>James Stewart</name>
+          <role>L.B. Jefferies</role>
+        </actor>
+        <actor id="actor-m0019-2">
+          <name>Grace Kelly</name>
+          <role>Lisa Carol Fremont</role>
+        </actor>
+        <actor id="actor-m0019-3">
+          <name>Thelma Ritter</name>
+          <role>Stella</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-0020">
+      <title>The Girl with the Dragon Tattoo</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Mystery</genre>
+      <releaseYear>2011</releaseYear>
+      <imdbRating>7.8</imdbRating>
+      <country>USA</country>
+      <synopsis>A disgraced journalist and a brilliant but deeply damaged hacker join forces to investigate the decades-old disappearance of a young woman from one of Sweden's most powerful and secretive families. Their investigation unearths a disturbing pattern of crimes that has been buried by privilege and silence for generations.</synopsis>
+      <cast>
+        <actor id="actor-m0020-1">
+          <name>Daniel Craig</name>
+          <role>Mikael Blomkvist</role>
+        </actor>
+        <actor id="actor-m0020-2">
+          <name>Rooney Mara</name>
+          <role>Lisbeth Salander</role>
+        </actor>
+        <actor id="actor-m0020-3">
+          <name>Christopher Plummer</name>
+          <role>Henrik Vanger</role>
+        </actor>
+      </cast>
+    </movie>
+    <!-- ==================== DRAMA (10) ==================== -->
+    <movie id="mov-0021">
+      <title>The Godfather</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Drama</genre>
+      <releaseYear>1972</releaseYear>
+      <imdbRating>9.2</imdbRating>
+      <country>USA</country>
+      <synopsis>The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant youngest son, who is gradually drawn into the brutal world of the Mafia. Francis Ford Coppola's epic portrait of loyalty, power, and corruption remains the definitive study of the American gangster film.</synopsis>
+      <cast>
+        <actor id="actor-m0021-1">
+          <name>Marlon Brando</name>
+          <role>Vito Corleone</role>
+        </actor>
+        <actor id="actor-m0021-2">
+          <name>Al Pacino</name>
+          <role>Michael Corleone</role>
+        </actor>
+        <actor id="actor-m0021-3">
+          <name>James Caan</name>
+          <role>Sonny Corleone</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-0022">
+      <title>The Shawshank Redemption</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Drama</genre>
+      <releaseYear>1994</releaseYear>
+      <imdbRating>9.3</imdbRating>
+      <country>USA</country>
+      <synopsis>A banker wrongly convicted of murdering his wife and her lover spends decades in a brutal Maine prison where he forms a transformative friendship with a longtime inmate and quietly engineers an audacious escape. The film is an enduring meditation on hope, human dignity, and the indomitable desire for freedom.</synopsis>
+      <cast>
+        <actor id="actor-m0022-1">
+          <name>Tim Robbins</name>
+          <role>Andy Dufresne</role>
+        </actor>
+        <actor id="actor-m0022-2">
+          <name>Morgan Freeman</name>
+          <role>Ellis Boyd "Red" Redding</role>
+        </actor>
+        <actor id="actor-m0022-3">
+          <name>Bob Gunton</name>
+          <role>Warden Norton</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-0023">
+      <title>Schindler's List</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Drama</genre>
+      <releaseYear>1993</releaseYear>
+      <imdbRating>9.0</imdbRating>
+      <country>USA</country>
+      <synopsis>A German businessman uses his factory and personal fortune to protect over a thousand Polish Jewish refugees during the Holocaust by employing them as essential wartime workers. Steven Spielberg's monochromatic masterpiece captures both the systematic horror of genocide and the transformative power of a single conscience.</synopsis>
+      <cast>
+        <actor id="actor-m0023-1">
+          <name>Liam Neeson</name>
+          <role>Oskar Schindler</role>
+        </actor>
+        <actor id="actor-m0023-2">
+          <name>Ben Kingsley</name>
+          <role>Itzhak Stern</role>
+        </actor>
+        <actor id="actor-m0023-3">
+          <name>Ralph Fiennes</name>
+          <role>Amon Goeth</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-0024">
+      <title>12 Angry Men</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Drama</genre>
+      <releaseYear>1957</releaseYear>
+      <imdbRating>9.0</imdbRating>
+      <country>USA</country>
+      <synopsis>Twelve jurors must reach a unanimous verdict in a murder trial where a young man's life hangs in the balance, but one holdout juror insists on examining the evidence before agreeing to a guilty verdict. Sidney Lumet's claustrophobic chamber drama dissects prejudice, groupthink, and the fragility of justice through a single afternoon of deliberation.</synopsis>
+      <cast>
+        <actor id="actor-m0024-1">
+          <name>Henry Fonda</name>
+          <role>Juror 8</role>
+        </actor>
+        <actor id="actor-m0024-2">
+          <name>Lee J. Cobb</name>
+          <role>Juror 3</role>
+        </actor>
+        <actor id="actor-m0024-3">
+          <name>Ed Begley</name>
+          <role>Juror 10</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-0025">
+      <title>Goodfellas</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Drama</genre>
+      <releaseYear>1990</releaseYear>
+      <imdbRating>8.7</imdbRating>
+      <country>USA</country>
+      <synopsis>The true story of Henry Hill, who grows up in a mob-connected family and rises through the ranks of organized crime alongside his volatile associates, until paranoia and betrayal bring the whole structure crashing down. Martin Scorsese's kinetic, stylishly constructed epic redefined the gangster genre with its portrayal of crime as seductive spectacle.</synopsis>
+      <cast>
+        <actor id="actor-m0025-1">
+          <name>Ray Liotta</name>
+          <role>Henry Hill</role>
+        </actor>
+        <actor id="actor-m0025-2">
+          <name>Robert De Niro</name>
+          <role>Jimmy Conway</role>
+        </actor>
+        <actor id="actor-m0025-3">
+          <name>Joe Pesci</name>
+          <role>Tommy DeVito</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-0026">
+      <title>Pulp Fiction</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Drama</genre>
+      <releaseYear>1994</releaseYear>
+      <imdbRating>8.9</imdbRating>
+      <country>USA</country>
+      <synopsis>Several interconnected stories involving Los Angeles criminals, a pair of hit men, and a boxer converge across a non-linear narrative that blends dark comedy with shocking violence. Quentin Tarantino's genre-defying landmark permanently altered the language of independent American cinema with its sharp dialogue and audacious structural choices.</synopsis>
+      <cast>
+        <actor id="actor-m0026-1">
+          <name>John Travolta</name>
+          <role>Vincent Vega</role>
+        </actor>
+        <actor id="actor-m0026-2">
+          <name>Samuel L. Jackson</name>
+          <role>Jules Winnfield</role>
+        </actor>
+        <actor id="actor-m0026-3">
+          <name>Uma Thurman</name>
+          <role>Mia Wallace</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-0027">
+      <title>The Pianist</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Drama</genre>
+      <releaseYear>2002</releaseYear>
+      <imdbRating>8.5</imdbRating>
+      <country>Poland</country>
+      <synopsis>A celebrated Polish-Jewish pianist survives the devastation of the Warsaw Ghetto during World War II by hiding in the ruins of the city and relying on the mercy of a sympathetic German officer who finds him near death. Roman Polanski's autobiographically resonant film is a testament to art's capacity to sustain life even in the most inhumane conditions.</synopsis>
+      <cast>
+        <actor id="actor-m0027-1">
+          <name>Adrien Brody</name>
+          <role>Wladyslaw Szpilman</role>
+        </actor>
+        <actor id="actor-m0027-2">
+          <name>Thomas Kretschmann</name>
+          <role>Captain Wilm Hosenfeld</role>
+        </actor>
+        <actor id="actor-m0027-3">
+          <name>Frank Finlay</name>
+          <role>The Father</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-0028">
+      <title>Whiplash</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Drama</genre>
+      <releaseYear>2014</releaseYear>
+      <imdbRating>8.5</imdbRating>
+      <country>USA</country>
+      <synopsis>An ambitious young jazz drummer at an elite New York music conservatory pushes himself to breaking point under the brutal and psychologically abusive tutelage of a demanding instructor. Damien Chazelle frames the film as an intense two-man duel that asks whether greatness can be achieved without human cost.</synopsis>
+      <cast>
+        <actor id="actor-m0028-1">
+          <name>Miles Teller</name>
+          <role>Andrew Neiman</role>
+        </actor>
+        <actor id="actor-m0028-2">
+          <name>J.K. Simmons</name>
+          <role>Terence Fletcher</role>
+        </actor>
+        <actor id="actor-m0028-3">
+          <name>Paul Reiser</name>
+          <role>Jim Neiman</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-0029">
+      <title>Pan's Labyrinth</title>
+      <originalLanguage>Spanish</originalLanguage>
+      <genre>Drama</genre>
+      <releaseYear>2006</releaseYear>
+      <imdbRating>8.2</imdbRating>
+      <country>Spain</country>
+      <synopsis>In post-Civil War Spain, a young girl retreats into an elaborate fantasy world populated by fauns and monsters to escape the brutal reality of living under her sadistic military stepfather. Guillermo del Toro weaves the two worlds together until the audience must decide for itself which reality is real and which is an escape.</synopsis>
+      <cast>
+        <actor id="actor-m0029-1">
+          <name>Ivana Baquero</name>
+          <role>Ofelia</role>
+        </actor>
+        <actor id="actor-m0029-2">
+          <name>Sergi Lopez</name>
+          <role>Captain Vidal</role>
+        </actor>
+        <actor id="actor-m0029-3">
+          <name>Doug Jones</name>
+          <role>Faun / Pale Man</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-0030">
+      <title>A Beautiful Mind</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Drama</genre>
+      <releaseYear>2001</releaseYear>
+      <imdbRating>8.2</imdbRating>
+      <country>USA</country>
+      <synopsis>The true story of John Nash, a brilliant but antisocial mathematician who makes groundbreaking contributions to game theory before being diagnosed with schizophrenia and spending decades fighting to reclaim his mind and his life. Ron Howard's biopic explores genius and mental illness as two sides of the same extraordinary coin.</synopsis>
+      <cast>
+        <actor id="actor-m0030-1">
+          <name>Russell Crowe</name>
+          <role>John Nash</role>
+        </actor>
+        <actor id="actor-m0030-2">
+          <name>Ed Harris</name>
+          <role>William Parcher</role>
+        </actor>
+        <actor id="actor-m0030-3">
+          <name>Jennifer Connelly</name>
+          <role>Alicia Nash</role>
+        </actor>
+      </cast>
+    </movie>
+    <!-- ==================== ACTION (10) ==================== -->
+    <movie id="mov-0031">
+      <title>Die Hard</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Action</genre>
+      <releaseYear>1988</releaseYear>
+      <imdbRating>8.2</imdbRating>
+      <country>USA</country>
+      <synopsis>A New York cop visiting his estranged wife in Los Angeles finds himself trapped in a skyscraper that has been seized by a sophisticated group of terrorists on Christmas Eve. Bruce Willis's career-defining performance as the wisecracking but vulnerable John McClane made Die Hard the blueprint for the modern action hero.</synopsis>
+      <cast>
+        <actor id="actor-m0031-1">
+          <name>Bruce Willis</name>
+          <role>John McClane</role>
+        </actor>
+        <actor id="actor-m0031-2">
+          <name>Alan Rickman</name>
+          <role>Hans Gruber</role>
+        </actor>
+        <actor id="actor-m0031-3">
+          <name>Bonnie Bedelia</name>
+          <role>Holly Gennaro</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-0032">
+      <title>Mad Max: Fury Road</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Action</genre>
+      <releaseYear>2015</releaseYear>
+      <imdbRating>8.1</imdbRating>
+      <country>Australia</country>
+      <synopsis>In a post-apocalyptic wasteland, a reluctant warrior and a renegade soldier escape from a tyrannical warlord across a deadly desert in a weaponized war rig, protecting a group of enslaved women. George Miller's relentless, largely practical-effects spectacle redefined the action genre by placing feminist resistance at the center of vehicular carnage.</synopsis>
+      <cast>
+        <actor id="actor-m0032-1">
+          <name>Tom Hardy</name>
+          <role>Max Rockatansky</role>
+        </actor>
+        <actor id="actor-m0032-2">
+          <name>Charlize Theron</name>
+          <role>Imperator Furiosa</role>
+        </actor>
+        <actor id="actor-m0032-3">
+          <name>Hugh Keays-Byrne</name>
+          <role>Immortan Joe</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-0033">
+      <title>John Wick</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Action</genre>
+      <releaseYear>2014</releaseYear>
+      <imdbRating>7.4</imdbRating>
+      <country>USA</country>
+      <synopsis>A retired hitman emerges from peaceful retirement to seek vengeance against the Russian mob boss's son who stole his car and killed the puppy that was his last connection to his deceased wife. The film's elegant world-building and precise, choreography-focused action sequences launched one of the most successful action franchises of the 2010s.</synopsis>
+      <cast>
+        <actor id="actor-m0033-1">
+          <name>Keanu Reeves</name>
+          <role>John Wick</role>
+        </actor>
+        <actor id="actor-m0033-2">
+          <name>Michael Nyqvist</name>
+          <role>Viggo Tarasov</role>
+        </actor>
+        <actor id="actor-m0033-3">
+          <name>Alfie Allen</name>
+          <role>Iosef Tarasov</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-0034">
+      <title>The Dark Knight</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Action</genre>
+      <releaseYear>2008</releaseYear>
+      <imdbRating>9.0</imdbRating>
+      <country>USA</country>
+      <synopsis>Batman faces his greatest psychological and ethical challenge when a criminal mastermind known as the Joker emerges to plunge Gotham City into anarchy, forcing the Caped Crusader to confront the cost of his own moral absolutism. Christopher Nolan's superhero film transcends the genre by functioning simultaneously as a post-9/11 allegory and a meditation on chaos versus order.</synopsis>
+      <cast>
+        <actor id="actor-m0034-1">
+          <name>Christian Bale</name>
+          <role>Bruce Wayne / Batman</role>
+        </actor>
+        <actor id="actor-m0034-2">
+          <name>Heath Ledger</name>
+          <role>The Joker</role>
+        </actor>
+        <actor id="actor-m0034-3">
+          <name>Aaron Eckhart</name>
+          <role>Harvey Dent</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-0035">
+      <title>Gladiator</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Action</genre>
+      <releaseYear>2000</releaseYear>
+      <imdbRating>8.5</imdbRating>
+      <country>USA</country>
+      <synopsis>A Roman general is betrayed and enslaved after the Emperor's jealous son murders his family, and he rises through the gladiatorial arena to take his revenge. Ridley Scott's grand epic combines spectacular action with a classical revenge narrative propelled by two towering performances at its center.</synopsis>
+      <cast>
+        <actor id="actor-m0035-1">
+          <name>Russell Crowe</name>
+          <role>Maximus Decimus Meridius</role>
+        </actor>
+        <actor id="actor-m0035-2">
+          <name>Joaquin Phoenix</name>
+          <role>Commodus</role>
+        </actor>
+        <actor id="actor-m0035-3">
+          <name>Oliver Reed</name>
+          <role>Proximo</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-0036">
+      <title>Heat</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Action</genre>
+      <releaseYear>1995</releaseYear>
+      <imdbRating>8.3</imdbRating>
+      <country>USA</country>
+      <synopsis>A veteran Los Angeles detective obsessively pursues a professional thief and his meticulous crew through a series of high-stakes heists, and the two men develop a mutual respect that only deepens the tragedy of their inevitable confrontation. Michael Mann's masterwork is both a towering crime epic and a quiet character study of men defined entirely by their work.</synopsis>
+      <cast>
+        <actor id="actor-m0036-1">
+          <name>Al Pacino</name>
+          <role>Lt. Vincent Hanna</role>
+        </actor>
+        <actor id="actor-m0036-2">
+          <name>Robert De Niro</name>
+          <role>Neil McCauley</role>
+        </actor>
+        <actor id="actor-m0036-3">
+          <name>Val Kilmer</name>
+          <role>Chris Shiherlis</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-0037">
+      <title>Casino Royale</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Action</genre>
+      <releaseYear>2006</releaseYear>
+      <imdbRating>8.0</imdbRating>
+      <country>UK</country>
+      <synopsis>James Bond earns his 007 status on his very first mission, a high-stakes poker game against a terrorist financier in Montenegro, while simultaneously falling dangerously in love with a conflicted treasury agent. Martin Campbell's gritty reboot stripped the franchise back to its essentials and gave Daniel Craig's Bond a vulnerability not seen since Sean Connery.</synopsis>
+      <cast>
+        <actor id="actor-m0037-1">
+          <name>Daniel Craig</name>
+          <role>James Bond</role>
+        </actor>
+        <actor id="actor-m0037-2">
+          <name>Eva Green</name>
+          <role>Vesper Lynd</role>
+        </actor>
+        <actor id="actor-m0037-3">
+          <name>Mads Mikkelsen</name>
+          <role>Le Chiffre</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-0038">
+      <title>The Raid</title>
+      <originalLanguage>Indonesian</originalLanguage>
+      <genre>Action</genre>
+      <releaseYear>2011</releaseYear>
+      <imdbRating>7.6</imdbRating>
+      <country>Indonesia</country>
+      <synopsis>A SWAT team becomes trapped in a Jakarta apartment block controlled floor-by-floor by a ruthless drug lord and his army of killers, leaving a rookie officer to fight his way out using only his martial arts skill and tactical cunning. Gareth Evans's visceral action film elevated Indonesian Pencak Silat to global prominence through relentless, precisely choreographed combat.</synopsis>
+      <cast>
+        <actor id="actor-m0038-1">
+          <name>Iko Uwais</name>
+          <role>Rama</role>
+        </actor>
+        <actor id="actor-m0038-2">
+          <name>Joe Taslim</name>
+          <role>Sergeant Jaka</role>
+        </actor>
+        <actor id="actor-m0038-3">
+          <name>Yayan Ruhian</name>
+          <role>Mad Dog</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-0039">
+      <title>Leon: The Professional</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Action</genre>
+      <releaseYear>1994</releaseYear>
+      <imdbRating>8.5</imdbRating>
+      <country>France</country>
+      <synopsis>A solitary and illiterate hitman reluctantly takes in a twelve-year-old girl after her family is slaughtered by a corrupt DEA agent, and the unlikely bond that develops between them changes both of their lives irrevocably. Luc Besson's film balances its tender central relationship against explosive action sequences and a memorably unhinged villain performance.</synopsis>
+      <cast>
+        <actor id="actor-m0039-1">
+          <name>Jean Reno</name>
+          <role>Leon</role>
+        </actor>
+        <actor id="actor-m0039-2">
+          <name>Natalie Portman</name>
+          <role>Mathilda</role>
+        </actor>
+        <actor id="actor-m0039-3">
+          <name>Gary Oldman</name>
+          <role>Norman Stansfield</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-0040">
+      <title>Mission: Impossible - Fallout</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Action</genre>
+      <releaseYear>2018</releaseYear>
+      <imdbRating>7.7</imdbRating>
+      <country>USA</country>
+      <synopsis>Ethan Hunt races against time across Paris, London, and Kashmir to prevent a shadowy organization from detonating three simultaneous nuclear devices after a mission gone wrong forces him to work alongside a suspicious CIA assassin. Christopher McQuarrie's practical-stunt spectacle pushed the boundaries of large-format action filmmaking and delivered the franchise's most breathlessly paced entry.</synopsis>
+      <cast>
+        <actor id="actor-m0040-1">
+          <name>Tom Cruise</name>
+          <role>Ethan Hunt</role>
+        </actor>
+        <actor id="actor-m0040-2">
+          <name>Henry Cavill</name>
+          <role>August Walker</role>
+        </actor>
+        <actor id="actor-m0040-3">
+          <name>Rebecca Ferguson</name>
+          <role>Ilsa Faust</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-demo-9001">
+      <title>Swagger Demo Movie</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Mystery</genre>
+      <releaseYear>2024</releaseYear>
+      <imdbRating>8.2</imdbRating>
+      <country>USA</country>
+      <synopsis>This is a demo movie created from Swagger UI. It proves that the API accepts XML request bodies and validates them with XSD.</synopsis>
+      <cast>
+        <actor id="actor-demo-9001-1">
+          <name>Demo Actor One</name>
+          <role>Lead</role>
+        </actor>
+        <actor id="actor-demo-9001-2">
+          <name>Demo Actor Two</name>
+          <role>Support</role>
+        </actor>
+      </cast>
+    </movie>
+    <movie id="mov-ext-1">
+      <title>Sunt Aut Facere Repellat Provident Occaecati Excepturi Optio Reprehenderit</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Drama</genre>
+      <releaseYear>2021</releaseYear>
+      <imdbRating>7.5</imdbRating>
+      <country>USA</country>
+      <synopsis>quia et suscipit
+suscipit recusandae consequuntur expedita et cum
+reprehenderit molestiae ut ut quas totam
+nostrum rerum est autem sunt rem eveniet architecto</synopsis>
+      <cast>
+        <actor id="actor-ext-1">
+          <name>External Actor</name>
+          <role>Lead</role>
+        </actor>
+      </cast>
+    </movie>
+  </movies>
+  <series>
+    <!-- ==================== THRILLER (4) ==================== -->
+    <tvShow id="ser-0001">
+      <title>Breaking Bad</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Thriller</genre>
+      <releaseYear>2008</releaseYear>
+      <imdbRating>9.5</imdbRating>
+      <country>USA</country>
+      <synopsis>A mild-mannered high school chemistry teacher diagnosed with terminal lung cancer partners with a former student to manufacture methamphetamine, and the transformation from desperate provider to ruthless drug kingpin destroys everyone around him. Vince Gilligan's meticulous five-season arc is considered one of the greatest character studies in television history.</synopsis>
+      <cast>
+        <actor id="actor-s0001-1">
+          <name>Bryan Cranston</name>
+          <role>Walter White</role>
+        </actor>
+        <actor id="actor-s0001-2">
+          <name>Aaron Paul</name>
+          <role>Jesse Pinkman</role>
+        </actor>
+        <actor id="actor-s0001-3">
+          <name>Anna Gunn</name>
+          <role>Skyler White</role>
+        </actor>
+      </cast>
+      <seasons>
+        <season number="1">
+          <episodes>
+            <episode id="ep-s0001-1-1">
+              <title>Pilot</title>
+              <durationMinutes>58</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="2">
+          <episodes>
+            <episode id="ep-s0001-2-1">
+              <title>Seven Thirty-Seven</title>
+              <durationMinutes>48</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="3">
+          <episodes>
+            <episode id="ep-s0001-3-1">
+              <title>No Mas</title>
+              <durationMinutes>47</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="4">
+          <episodes>
+            <episode id="ep-s0001-4-1">
+              <title>Box Cutter</title>
+              <durationMinutes>47</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="5">
+          <episodes>
+            <episode id="ep-s0001-5-1">
+              <title>Live Free or Die</title>
+              <durationMinutes>47</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+      </seasons>
+    </tvShow>
+    <tvShow id="ser-0002">
+      <title>Mr. Robot</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Thriller</genre>
+      <releaseYear>2015</releaseYear>
+      <imdbRating>8.5</imdbRating>
+      <country>USA</country>
+      <synopsis>A socially isolated cybersecurity engineer with severe social anxiety and a morphine addiction is recruited by a mysterious anarchist hacker to bring down the global corporate conglomerate that controls most of the world's debt. Sam Esmail's series is a technically accurate portrait of hacking culture wrapped inside a deeply personal psychological puzzle.</synopsis>
+      <cast>
+        <actor id="actor-s0002-1">
+          <name>Rami Malek</name>
+          <role>Elliot Alderson</role>
+        </actor>
+        <actor id="actor-s0002-2">
+          <name>Christian Slater</name>
+          <role>Mr. Robot</role>
+        </actor>
+        <actor id="actor-s0002-3">
+          <name>Portia Doubleday</name>
+          <role>Angela Moss</role>
+        </actor>
+      </cast>
+      <seasons>
+        <season number="1">
+          <episodes>
+            <episode id="ep-s0002-1-1">
+              <title>eps1.0_hellofriend.mov</title>
+              <durationMinutes>50</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="2">
+          <episodes>
+            <episode id="ep-s0002-2-1">
+              <title>eps2.0_unm4sk-pt1.tc</title>
+              <durationMinutes>60</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="3">
+          <episodes>
+            <episode id="ep-s0002-3-1">
+              <title>eps3.0_power-saver-mode.h</title>
+              <durationMinutes>52</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="4">
+          <episodes>
+            <episode id="ep-s0002-4-1">
+              <title>401 Unauthorized</title>
+              <durationMinutes>55</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+      </seasons>
+    </tvShow>
+    <tvShow id="ser-0003">
+      <title>Ozark</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Thriller</genre>
+      <releaseYear>2017</releaseYear>
+      <imdbRating>8.5</imdbRating>
+      <country>USA</country>
+      <synopsis>A Chicago financial advisor is forced to uproot his family and move to the Missouri Ozarks after a money-laundering scheme with a Mexican drug cartel goes wrong, where he must launder ever-increasing sums to keep his family alive. The show examines how ordinary moral compromises cascade into irreversible criminality through two intensely committed lead performances.</synopsis>
+      <cast>
+        <actor id="actor-s0003-1">
+          <name>Jason Bateman</name>
+          <role>Marty Byrde</role>
+        </actor>
+        <actor id="actor-s0003-2">
+          <name>Laura Linney</name>
+          <role>Wendy Byrde</role>
+        </actor>
+        <actor id="actor-s0003-3">
+          <name>Julia Garner</name>
+          <role>Ruth Langmore</role>
+        </actor>
+      </cast>
+      <seasons>
+        <season number="1">
+          <episodes>
+            <episode id="ep-s0003-1-1">
+              <title>Sugarwood</title>
+              <durationMinutes>60</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="2">
+          <episodes>
+            <episode id="ep-s0003-2-1">
+              <title>Reparations</title>
+              <durationMinutes>55</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="3">
+          <episodes>
+            <episode id="ep-s0003-3-1">
+              <title>Wartime</title>
+              <durationMinutes>57</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="4">
+          <episodes>
+            <episode id="ep-s0003-4-1">
+              <title>The Beginning of the End</title>
+              <durationMinutes>62</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+      </seasons>
+    </tvShow>
+    <tvShow id="ser-0004">
+      <title>Better Call Saul</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Thriller</genre>
+      <releaseYear>2015</releaseYear>
+      <imdbRating>8.9</imdbRating>
+      <country>USA</country>
+      <synopsis>The prequel and sequel to Breaking Bad follows the transformation of Jimmy McGill, a small-time lawyer with good intentions, into the morally bankrupt criminal attorney Saul Goodman, while also tracing the parallel story of a cartel fixer who becomes something else entirely. The series surpassed its predecessor in the estimation of many critics through its patient, novelistic approach to character deterioration.</synopsis>
+      <cast>
+        <actor id="actor-s0004-1">
+          <name>Bob Odenkirk</name>
+          <role>Jimmy McGill / Saul Goodman</role>
+        </actor>
+        <actor id="actor-s0004-2">
+          <name>Rhea Seehorn</name>
+          <role>Kim Wexler</role>
+        </actor>
+        <actor id="actor-s0004-3">
+          <name>Jonathan Banks</name>
+          <role>Mike Ehrmantraut</role>
+        </actor>
+      </cast>
+      <seasons>
+        <season number="1">
+          <episodes>
+            <episode id="ep-s0004-1-1">
+              <title>Uno</title>
+              <durationMinutes>53</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="2">
+          <episodes>
+            <episode id="ep-s0004-2-1">
+              <title>Switch</title>
+              <durationMinutes>46</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="3">
+          <episodes>
+            <episode id="ep-s0004-3-1">
+              <title>Mabel</title>
+              <durationMinutes>52</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="4">
+          <episodes>
+            <episode id="ep-s0004-4-1">
+              <title>Smoke</title>
+              <durationMinutes>50</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="5">
+          <episodes>
+            <episode id="ep-s0004-5-1">
+              <title>Magic Man</title>
+              <durationMinutes>51</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="6">
+          <episodes>
+            <episode id="ep-s0004-6-1">
+              <title>Wine and Roses</title>
+              <durationMinutes>60</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+      </seasons>
+    </tvShow>
+    <!-- ==================== MYSTERY (4) ==================== -->
+    <tvShow id="ser-0005">
+      <title>Sherlock</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Mystery</genre>
+      <releaseYear>2010</releaseYear>
+      <imdbRating>9.1</imdbRating>
+      <country>UK</country>
+      <synopsis>A modernized adaptation of Arthur Conan Doyle's classic detective stories places Sherlock Holmes and Dr. Watson in contemporary London, where the eccentric genius solves seemingly impossible cases using radical deductive reasoning and a forensic smartphone. Mark Gatiss and Steven Moffat's series reinvented the source material as a sleek, visually inventive crime procedural that earned global cult status.</synopsis>
+      <cast>
+        <actor id="actor-s0005-1">
+          <name>Benedict Cumberbatch</name>
+          <role>Sherlock Holmes</role>
+        </actor>
+        <actor id="actor-s0005-2">
+          <name>Martin Freeman</name>
+          <role>Dr. John Watson</role>
+        </actor>
+        <actor id="actor-s0005-3">
+          <name>Andrew Scott</name>
+          <role>Jim Moriarty</role>
+        </actor>
+      </cast>
+      <seasons>
+        <season number="1">
+          <episodes>
+            <episode id="ep-s0005-1-1">
+              <title>A Study in Pink</title>
+              <durationMinutes>88</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="2">
+          <episodes>
+            <episode id="ep-s0005-2-1">
+              <title>A Scandal in Belgravia</title>
+              <durationMinutes>90</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="3">
+          <episodes>
+            <episode id="ep-s0005-3-1">
+              <title>The Empty Hearse</title>
+              <durationMinutes>90</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="4">
+          <episodes>
+            <episode id="ep-s0005-4-1">
+              <title>The Six Thatchers</title>
+              <durationMinutes>90</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+      </seasons>
+    </tvShow>
+    <tvShow id="ser-0006">
+      <title>Dark</title>
+      <originalLanguage>German</originalLanguage>
+      <genre>Mystery</genre>
+      <releaseYear>2017</releaseYear>
+      <imdbRating>8.8</imdbRating>
+      <country>Germany</country>
+      <synopsis>When children begin disappearing in the small German town of Winden, four interconnected families uncover a conspiracy that stretches across multiple time periods spanning generations, revealing a dark and intricate web of time travel and predestination. Netflix's first German-language original series is a densely plotted and visually stunning meditation on determinism and the impossibility of escaping the past.</synopsis>
+      <cast>
+        <actor id="actor-s0006-1">
+          <name>Louis Hofmann</name>
+          <role>Jonas Kahnwald</role>
+        </actor>
+        <actor id="actor-s0006-2">
+          <name>Lisa Vicari</name>
+          <role>Martha Nielsen</role>
+        </actor>
+        <actor id="actor-s0006-3">
+          <name>Oliver Masucci</name>
+          <role>Ulrich Nielsen</role>
+        </actor>
+      </cast>
+      <seasons>
+        <season number="1">
+          <episodes>
+            <episode id="ep-s0006-1-1">
+              <title>Secrets</title>
+              <durationMinutes>51</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="2">
+          <episodes>
+            <episode id="ep-s0006-2-1">
+              <title>Beginnings and Endings</title>
+              <durationMinutes>52</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="3">
+          <episodes>
+            <episode id="ep-s0006-3-1">
+              <title>Deja-vu</title>
+              <durationMinutes>59</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+      </seasons>
+    </tvShow>
+    <tvShow id="ser-0007">
+      <title>Broadchurch</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Mystery</genre>
+      <releaseYear>2013</releaseYear>
+      <imdbRating>8.4</imdbRating>
+      <country>UK</country>
+      <synopsis>The murder of an eleven-year-old boy in a small Dorset coastal town shatters the community's sense of safety as two contrasting detectives investigate suspects hidden among people who thought they knew each other. Chris Chibnall's BAFTA-winning series is as much a study of grief and collective trauma as it is a crime procedural.</synopsis>
+      <cast>
+        <actor id="actor-s0007-1">
+          <name>Olivia Colman</name>
+          <role>DS Ellie Miller</role>
+        </actor>
+        <actor id="actor-s0007-2">
+          <name>David Tennant</name>
+          <role>DI Alec Hardy</role>
+        </actor>
+        <actor id="actor-s0007-3">
+          <name>Andrew Buchan</name>
+          <role>Mark Latimer</role>
+        </actor>
+      </cast>
+      <seasons>
+        <season number="1">
+          <episodes>
+            <episode id="ep-s0007-1-1">
+              <title>Episode 1</title>
+              <durationMinutes>46</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="2">
+          <episodes>
+            <episode id="ep-s0007-2-1">
+              <title>Episode 1</title>
+              <durationMinutes>46</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="3">
+          <episodes>
+            <episode id="ep-s0007-3-1">
+              <title>Episode 1</title>
+              <durationMinutes>46</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+      </seasons>
+    </tvShow>
+    <tvShow id="ser-0008">
+      <title>The Sinner</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Mystery</genre>
+      <releaseYear>2017</releaseYear>
+      <imdbRating>7.9</imdbRating>
+      <country>USA</country>
+      <synopsis>An anthology crime series centered on Detective Harry Ambrose, a dogged investigator who becomes obsessed not just with determining who committed a crime but with understanding why, drawing him into the deeply buried psychological traumas of each case's perpetrators. Each season presents a complete self-contained mystery that functions simultaneously as a portrait of a fractured psyche.</synopsis>
+      <cast>
+        <actor id="actor-s0008-1">
+          <name>Bill Pullman</name>
+          <role>Detective Harry Ambrose</role>
+        </actor>
+        <actor id="actor-s0008-2">
+          <name>Jessica Biel</name>
+          <role>Cora Tannetti</role>
+        </actor>
+        <actor id="actor-s0008-3">
+          <name>Carrie Coon</name>
+          <role>Vera Walker</role>
+        </actor>
+      </cast>
+      <seasons>
+        <season number="1">
+          <episodes>
+            <episode id="ep-s0008-1-1">
+              <title>Part I</title>
+              <durationMinutes>51</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="2">
+          <episodes>
+            <episode id="ep-s0008-2-1">
+              <title>Part I</title>
+              <durationMinutes>49</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="3">
+          <episodes>
+            <episode id="ep-s0008-3-1">
+              <title>Part I</title>
+              <durationMinutes>50</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="4">
+          <episodes>
+            <episode id="ep-s0008-4-1">
+              <title>Part I</title>
+              <durationMinutes>50</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+      </seasons>
+    </tvShow>
+    <!-- ==================== DRAMA (4) ==================== -->
+    <tvShow id="ser-0009">
+      <title>The Sopranos</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Drama</genre>
+      <releaseYear>1999</releaseYear>
+      <imdbRating>9.2</imdbRating>
+      <country>USA</country>
+      <synopsis>New Jersey mob boss Tony Soprano attempts to balance the competing demands of his criminal organization and his dysfunctional suburban family while attending therapy sessions that gradually expose the psychological roots of his violence. David Chase's landmark HBO series fundamentally changed what prestige television could aspire to in terms of moral complexity and narrative ambition.</synopsis>
+      <cast>
+        <actor id="actor-s0009-1">
+          <name>James Gandolfini</name>
+          <role>Tony Soprano</role>
+        </actor>
+        <actor id="actor-s0009-2">
+          <name>Edie Falco</name>
+          <role>Carmela Soprano</role>
+        </actor>
+        <actor id="actor-s0009-3">
+          <name>Lorraine Bracco</name>
+          <role>Dr. Jennifer Melfi</role>
+        </actor>
+      </cast>
+      <seasons>
+        <season number="1">
+          <episodes>
+            <episode id="ep-s0009-1-1">
+              <title>The Sopranos</title>
+              <durationMinutes>52</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="2">
+          <episodes>
+            <episode id="ep-s0009-2-1">
+              <title>Guy Walks into a Psychiatrist's Office</title>
+              <durationMinutes>52</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="3">
+          <episodes>
+            <episode id="ep-s0009-3-1">
+              <title>Mr. Ruggerio's Neighborhood</title>
+              <durationMinutes>54</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="4">
+          <episodes>
+            <episode id="ep-s0009-4-1">
+              <title>For All Debts Public and Private</title>
+              <durationMinutes>52</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="5">
+          <episodes>
+            <episode id="ep-s0009-5-1">
+              <title>Two Tonys</title>
+              <durationMinutes>65</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="6">
+          <episodes>
+            <episode id="ep-s0009-6-1">
+              <title>Members Only</title>
+              <durationMinutes>62</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+      </seasons>
+    </tvShow>
+    <tvShow id="ser-0010">
+      <title>The Wire</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Drama</genre>
+      <releaseYear>2002</releaseYear>
+      <imdbRating>9.3</imdbRating>
+      <country>USA</country>
+      <synopsis>Each season of David Simon's Baltimore crime epic focuses on a different institution of the city, from the drug trade and law enforcement to schools, newspapers, and the port, building a systemic portrait of how institutions fail the individuals trapped inside them. Widely considered the greatest television drama ever made, The Wire demands patience before delivering rewards of rare emotional and intellectual depth.</synopsis>
+      <cast>
+        <actor id="actor-s0010-1">
+          <name>Dominic West</name>
+          <role>Detective Jimmy McNulty</role>
+        </actor>
+        <actor id="actor-s0010-2">
+          <name>Idris Elba</name>
+          <role>Stringer Bell</role>
+        </actor>
+        <actor id="actor-s0010-3">
+          <name>Michael K. Williams</name>
+          <role>Omar Little</role>
+        </actor>
+      </cast>
+      <seasons>
+        <season number="1">
+          <episodes>
+            <episode id="ep-s0010-1-1">
+              <title>The Target</title>
+              <durationMinutes>61</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="2">
+          <episodes>
+            <episode id="ep-s0010-2-1">
+              <title>Ebb Tide</title>
+              <durationMinutes>60</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="3">
+          <episodes>
+            <episode id="ep-s0010-3-1">
+              <title>Time After Time</title>
+              <durationMinutes>59</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="4">
+          <episodes>
+            <episode id="ep-s0010-4-1">
+              <title>Boys of Summer</title>
+              <durationMinutes>65</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="5">
+          <episodes>
+            <episode id="ep-s0010-5-1">
+              <title>More with Less</title>
+              <durationMinutes>58</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+      </seasons>
+    </tvShow>
+    <tvShow id="ser-0011">
+      <title>Succession</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Drama</genre>
+      <releaseYear>2018</releaseYear>
+      <imdbRating>8.9</imdbRating>
+      <country>USA</country>
+      <synopsis>The dysfunctional Roy family battles for control of their global media and entertainment empire as their aging patriarch Logan Roy contemplates his succession, turning every family gathering into a vicious power struggle masked by wealth and wit. Jesse Armstrong's Shakespearean satire uses the mechanics of a corporate thriller to deliver a devastating study of how power corrupts love and family.</synopsis>
+      <cast>
+        <actor id="actor-s0011-1">
+          <name>Brian Cox</name>
+          <role>Logan Roy</role>
+        </actor>
+        <actor id="actor-s0011-2">
+          <name>Jeremy Strong</name>
+          <role>Kendall Roy</role>
+        </actor>
+        <actor id="actor-s0011-3">
+          <name>Sarah Snook</name>
+          <role>Siobhan Roy</role>
+        </actor>
+      </cast>
+      <seasons>
+        <season number="1">
+          <episodes>
+            <episode id="ep-s0011-1-1">
+              <title>Celebration</title>
+              <durationMinutes>56</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="2">
+          <episodes>
+            <episode id="ep-s0011-2-1">
+              <title>The Summer Palace</title>
+              <durationMinutes>54</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="3">
+          <episodes>
+            <episode id="ep-s0011-3-1">
+              <title>Secession</title>
+              <durationMinutes>65</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="4">
+          <episodes>
+            <episode id="ep-s0011-4-1">
+              <title>The Munsters</title>
+              <durationMinutes>66</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+      </seasons>
+    </tvShow>
+    <tvShow id="ser-0012">
+      <title>The Crown</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Drama</genre>
+      <releaseYear>2016</releaseYear>
+      <imdbRating>8.6</imdbRating>
+      <country>UK</country>
+      <synopsis>The lavishly produced Netflix drama chronicles the reign of Queen Elizabeth II from her marriage to Prince Philip in 1947 through the turbulent decades that followed, examining the private and political costs of the British monarchy. Peter Morgan's series uses meticulous historical reconstruction to ask how institutions survive by demanding that individuals sacrifice their authentic selves.</synopsis>
+      <cast>
+        <actor id="actor-s0012-1">
+          <name>Claire Foy</name>
+          <role>Queen Elizabeth II</role>
+        </actor>
+        <actor id="actor-s0012-2">
+          <name>Matt Smith</name>
+          <role>Prince Philip</role>
+        </actor>
+        <actor id="actor-s0012-3">
+          <name>Olivia Colman</name>
+          <role>Queen Elizabeth II (Seasons 3-4)</role>
+        </actor>
+      </cast>
+      <seasons>
+        <season number="1">
+          <episodes>
+            <episode id="ep-s0012-1-1">
+              <title>Wolferton Splash</title>
+              <durationMinutes>57</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="2">
+          <episodes>
+            <episode id="ep-s0012-2-1">
+              <title>Misadventure</title>
+              <durationMinutes>55</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="3">
+          <episodes>
+            <episode id="ep-s0012-3-1">
+              <title>Olding</title>
+              <durationMinutes>55</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="4">
+          <episodes>
+            <episode id="ep-s0012-4-1">
+              <title>Gold Stick</title>
+              <durationMinutes>55</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="5">
+          <episodes>
+            <episode id="ep-s0012-5-1">
+              <title>Queen Victoria Syndrome</title>
+              <durationMinutes>55</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="6">
+          <episodes>
+            <episode id="ep-s0012-6-1">
+              <title>Survival of the Fittest</title>
+              <durationMinutes>55</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+      </seasons>
+    </tvShow>
+    <!-- ==================== ACTION (3) ==================== -->
+    <tvShow id="ser-0013">
+      <title>Peaky Blinders</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Action</genre>
+      <releaseYear>2013</releaseYear>
+      <imdbRating>8.8</imdbRating>
+      <country>UK</country>
+      <synopsis>In post-World War One Birmingham, the ambitious and ruthless Tommy Shelby leads the Peaky Blinders gang from small-time crime into a sprawling criminal empire while navigating the treacherous worlds of politics, police, and rival gangsters. Steven Knight's stylized period drama combines lush cinematography and an anachronistic rock soundtrack to create a uniquely modern gangster epic.</synopsis>
+      <cast>
+        <actor id="actor-s0013-1">
+          <name>Cillian Murphy</name>
+          <role>Tommy Shelby</role>
+        </actor>
+        <actor id="actor-s0013-2">
+          <name>Helen McCrory</name>
+          <role>Polly Gray</role>
+        </actor>
+        <actor id="actor-s0013-3">
+          <name>Paul Anderson</name>
+          <role>Arthur Shelby</role>
+        </actor>
+      </cast>
+      <seasons>
+        <season number="1">
+          <episodes>
+            <episode id="ep-s0013-1-1">
+              <title>Episode 1</title>
+              <durationMinutes>57</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="2">
+          <episodes>
+            <episode id="ep-s0013-2-1">
+              <title>Episode 1</title>
+              <durationMinutes>55</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="3">
+          <episodes>
+            <episode id="ep-s0013-3-1">
+              <title>Episode 1</title>
+              <durationMinutes>55</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="4">
+          <episodes>
+            <episode id="ep-s0013-4-1">
+              <title>Blackbird</title>
+              <durationMinutes>53</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="5">
+          <episodes>
+            <episode id="ep-s0013-5-1">
+              <title>Black Day</title>
+              <durationMinutes>60</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="6">
+          <episodes>
+            <episode id="ep-s0013-6-1">
+              <title>Black Day</title>
+              <durationMinutes>65</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+      </seasons>
+    </tvShow>
+    <tvShow id="ser-0014">
+      <title>Money Heist</title>
+      <originalLanguage>Spanish</originalLanguage>
+      <genre>Action</genre>
+      <releaseYear>2017</releaseYear>
+      <imdbRating>8.3</imdbRating>
+      <country>Spain</country>
+      <synopsis>A criminal mastermind known only as The Professor recruits eight thieves with distinct skills to carry out an elaborate heist on the Royal Mint of Spain, taking hostages and barricading themselves inside while the Professor negotiates with police from outside. The Spanish heist series became one of Netflix's most-watched non-English language shows, celebrated for its relentless escalation and politically charged imagery.</synopsis>
+      <cast>
+        <actor id="actor-s0014-1">
+          <name>Alvaro Morte</name>
+          <role>The Professor</role>
+        </actor>
+        <actor id="actor-s0014-2">
+          <name>Ursula Corbero</name>
+          <role>Tokyo</role>
+        </actor>
+        <actor id="actor-s0014-3">
+          <name>Itziar Ituno</name>
+          <role>Inspector Raquel Murillo</role>
+        </actor>
+      </cast>
+      <seasons>
+        <season number="1">
+          <episodes>
+            <episode id="ep-s0014-1-1">
+              <title>Episode 1</title>
+              <durationMinutes>50</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="2">
+          <episodes>
+            <episode id="ep-s0014-2-1">
+              <title>Episode 1</title>
+              <durationMinutes>48</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="3">
+          <episodes>
+            <episode id="ep-s0014-3-1">
+              <title>Yo Soy la Jungla</title>
+              <durationMinutes>48</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="4">
+          <episodes>
+            <episode id="ep-s0014-4-1">
+              <title>Game Over</title>
+              <durationMinutes>50</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="5">
+          <episodes>
+            <episode id="ep-s0014-5-1">
+              <title>From Madrid with Love</title>
+              <durationMinutes>52</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+      </seasons>
+    </tvShow>
+    <tvShow id="ser-0015">
+      <title>Narcos</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Action</genre>
+      <releaseYear>2015</releaseYear>
+      <imdbRating>8.8</imdbRating>
+      <country>USA</country>
+      <synopsis>Based on true events, Narcos chronicles the rise and fall of Colombian drug lord Pablo Escobar and the Medellin cartel through the eyes of the DEA agents tasked with bringing them down, blending documentary-style narration with dramatized sequences filmed on location in Colombia. The series' unflinching portrayal of the cocaine trade's political, social, and personal consequences made it one of Netflix's flagship international productions.</synopsis>
+      <cast>
+        <actor id="actor-s0015-1">
+          <name>Wagner Moura</name>
+          <role>Pablo Escobar</role>
+        </actor>
+        <actor id="actor-s0015-2">
+          <name>Boyd Holbrook</name>
+          <role>Steve Murphy</role>
+        </actor>
+        <actor id="actor-s0015-3">
+          <name>Pedro Pascal</name>
+          <role>Javier Pena</role>
+        </actor>
+      </cast>
+      <seasons>
+        <season number="1">
+          <episodes>
+            <episode id="ep-s0015-1-1">
+              <title>Descenso</title>
+              <durationMinutes>53</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="2">
+          <episodes>
+            <episode id="ep-s0015-2-1">
+              <title>Free at Last</title>
+              <durationMinutes>51</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+        <season number="3">
+          <episodes>
+            <episode id="ep-s0015-3-1">
+              <title>The Kingpin Strategy</title>
+              <durationMinutes>51</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+      </seasons>
+    </tvShow>
+  </series>
+</videoCatalog>

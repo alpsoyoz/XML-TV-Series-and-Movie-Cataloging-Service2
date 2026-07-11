@@ -1,0 +1,31 @@
+<!ELEMENT videoCatalog (movies, series)>
+
+<!ELEMENT movies (movie+)>
+<!ELEMENT movie (title, originalLanguage, genre, releaseYear, imdbRating, country, synopsis, cast)>
+<!ATTLIST movie id CDATA #REQUIRED>
+
+<!ELEMENT series (tvShow+)>
+<!ELEMENT tvShow (title, originalLanguage, genre, releaseYear, imdbRating, country, synopsis, cast, seasons)>
+<!ATTLIST tvShow id CDATA #REQUIRED>
+
+<!ELEMENT title (#PCDATA)>
+<!ELEMENT originalLanguage (#PCDATA)>
+<!ELEMENT genre (#PCDATA)>
+<!ELEMENT releaseYear (#PCDATA)>
+<!ELEMENT imdbRating (#PCDATA)>
+<!ELEMENT country (#PCDATA)>
+<!ELEMENT synopsis (#PCDATA)>
+
+<!ELEMENT cast (actor+)>
+<!ELEMENT actor (name, role)>
+<!ATTLIST actor id CDATA #REQUIRED>
+<!ELEMENT name (#PCDATA)>
+<!ELEMENT role (#PCDATA)>
+
+<!ELEMENT seasons (season+)>
+<!ELEMENT season (episodes)>
+<!ATTLIST season number CDATA #REQUIRED>
+<!ELEMENT episodes (episode+)>
+<!ELEMENT episode (title, durationMinutes)>
+<!ATTLIST episode id CDATA #REQUIRED>
+<!ELEMENT durationMinutes (#PCDATA)>

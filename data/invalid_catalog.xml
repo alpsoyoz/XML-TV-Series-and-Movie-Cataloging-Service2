@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- This file fails validation because releaseYear is text and imdbRating is greater than 10.0 -->
+<videoCatalog>
+  <movies>
+    <movie id="mov-invalid-0001">
+      <title>Broken Input</title>
+      <originalLanguage>Spanish</originalLanguage>
+      <genre>Thriller</genre>
+      <releaseYear>twoThousandTwenty</releaseYear>
+      <imdbRating>12.2</imdbRating>
+      <country>Spain</country>
+      <synopsis>Invalid payload for schema failure demonstration.</synopsis>
+      <cast>
+        <actor id="actor-invalid-01">
+          <name>Demo Actor</name>
+          <role>Lead</role>
+        </actor>
+      </cast>
+    </movie>
+  </movies>
+  <series>
+    <tvShow id="ser-0001">
+      <title>Placeholder Show</title>
+      <originalLanguage>English</originalLanguage>
+      <genre>Mystery</genre>
+      <releaseYear>2018</releaseYear>
+      <imdbRating>7.2</imdbRating>
+      <country>UK</country>
+      <synopsis>A placeholder valid series block.</synopsis>
+      <cast>
+        <actor id="actor-valid-01">
+          <name>Valid Actor</name>
+          <role>Main</role>
+        </actor>
+      </cast>
+      <seasons>
+        <season number="1">
+          <episodes>
+            <episode id="ep-valid-1">
+              <title>Pilot</title>
+              <durationMinutes>44</durationMinutes>
+            </episode>
+          </episodes>
+        </season>
+      </seasons>
+    </tvShow>
+  </series>
+</videoCatalog>

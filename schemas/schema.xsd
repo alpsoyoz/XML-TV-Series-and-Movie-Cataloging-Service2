@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+  <xs:simpleType name="genreType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Thriller"/>
+      <xs:enumeration value="Mystery"/>
+      <xs:enumeration value="Drama"/>
+      <xs:enumeration value="Action"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="releaseYearType">
+    <xs:restriction base="xs:integer">
+      <xs:minInclusive value="1900"/>
+      <xs:maxInclusive value="2035"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="ratingType">
+    <xs:restriction base="xs:decimal">
+      <xs:minInclusive value="0.0"/>
+      <xs:maxInclusive value="10.0"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:complexType name="actorType">
+    <xs:sequence>
+      <xs:element name="name" type="xs:string"/>
+      <xs:element name="role" type="xs:string"/>
+    </xs:sequence>
+    <xs:attribute name="id" type="xs:string" use="required"/>
+  </xs:complexType>
+
+  <xs:complexType name="castType">
+    <xs:sequence>
+      <xs:element name="actor" type="actorType" minOccurs="1" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="episodeType">
+    <xs:sequence>
+      <xs:element name="title" type="xs:string"/>
+      <xs:element name="durationMinutes" type="xs:integer"/>
+    </xs:sequence>
+    <xs:attribute name="id" type="xs:string" use="required"/>
+  </xs:complexType>
+
+  <xs:complexType name="seasonType">
+    <xs:sequence>
+      <xs:element name="episodes">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="episode" type="episodeType" minOccurs="1" maxOccurs="unbounded"/>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+    <xs:attribute name="number" type="xs:integer" use="required"/>
+  </xs:complexType>
+
+  <xs:complexType name="movieType">
+    <xs:sequence>
+      <xs:element name="title" type="xs:string"/>
+      <xs:element name="originalLanguage" type="xs:string"/>
+      <xs:element name="genre" type="genreType"/>
+      <xs:element name="releaseYear" type="releaseYearType"/>
+      <xs:element name="imdbRating" type="ratingType"/>
+      <xs:element name="country" type="xs:string"/>
+      <xs:element name="synopsis" type="xs:string"/>
+      <xs:element name="cast" type="castType"/>
+    </xs:sequence>
+    <xs:attribute name="id" type="xs:string" use="required"/>
+  </xs:complexType>
+
+  <xs:complexType name="tvShowType">
+    <xs:sequence>
+      <xs:element name="title" type="xs:string"/>
+      <xs:element name="originalLanguage" type="xs:string"/>
+      <xs:element name="genre" type="genreType"/>
+      <xs:element name="releaseYear" type="releaseYearType"/>
+      <xs:element name="imdbRating" type="ratingType"/>
+      <xs:element name="country" type="xs:string"/>
+      <xs:element name="synopsis" type="xs:string"/>
+      <xs:element name="cast" type="castType"/>
+      <xs:element name="seasons">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="season" type="seasonType" minOccurs="1" maxOccurs="unbounded"/>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+    <xs:attribute name="id" type="xs:string" use="required"/>
+  </xs:complexType>
+
+  <xs:element name="movie" type="movieType"/>
+
+  <xs:element name="videoCatalog">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="movies">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="movie" type="movieType" minOccurs="1" maxOccurs="unbounded"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="series">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="tvShow" type="tvShowType" minOccurs="1" maxOccurs="unbounded"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
